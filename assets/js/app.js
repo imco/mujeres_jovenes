@@ -400,6 +400,49 @@ const COMPARE_COLOR_WORST = '#ffc0a8';
 const COMPARE_COLOR_NEUTRAL_LOW = '#f7f6fc';
 const COMPARE_COLOR_NEUTRAL_HIGH = '#cfcbe8';
 
+// ── Correcciones a los datos de la pestaña CDMX ──────────────────────────────
+// El Sheet marca "Porcentaje" en todos los indicadores. Mientras se corrige en el
+// origen, aquí se fijan la unidad real y la definición revisada de la brecha.
+const CDMX_AJUSTES = {
+  'Feminicidios': { Unidad: 'Tasa por cada 100 mil mujeres' },
+  'Delitos sexuales': { Unidad: 'Tasa por cada 100 mil mujeres' },
+  'Duración de la jornada laboral': { Unidad: 'Horas a la semana' },
+  'Horas promedio destinadas a las tareas del hogar': { Unidad: 'Horas a la semana' },
+  'Horas promedio destinadas a los cuidados': { Unidad: 'Horas a la semana' },
+  'Brecha de ingresos': {
+    Que_mide: 'Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.'
+  }
+};
+
+// ── Vista "Comparar" (dispersión) de la pestaña CDMX ─────────────────────────
+// Un punto por alcaldía; X y Y son dos indicadores elegidos por el lector.
+// `mas`/`menos` arman el texto de cada cuadrante («Mayor participación
+// económica y más informalidad»): describen qué significa un valor alto o bajo.
+// Quedan fuera los indicadores de la ENIGH (programas sociales, tareas del
+// hogar, cuidados y dependencia de ingresos): solo tienen dato en 5 alcaldías.
+const SCATTER_INDICATORS = [
+  { variable: 'Tasa de participación económica de las mujeres', label: 'Tasa de participación económica', mas: 'mayor participación económica', menos: 'menor participación económica' },
+  { variable: 'Informalidad', label: 'Informalidad', mas: 'más informalidad', menos: 'menos informalidad' },
+  { variable: 'Mujeres jóvenes con trabajo precario', label: 'Trabajo precario', mas: 'más trabajo precario', menos: 'menos trabajo precario' },
+  { variable: 'Mujeres fuera del sistema educativo y del mercado de trabajo', label: 'Fuera del sistema educativo y del mercado laboral', mas: 'más mujeres que no estudian ni trabajan', menos: 'menos mujeres que no estudian ni trabajan' },
+  { variable: 'Porcentaje de mujeres con hijos', label: 'Mujeres con hijos', mas: 'más mujeres con hijos', menos: 'menos mujeres con hijos' },
+  { variable: 'Rezago educativo', label: 'Rezago educativo', mas: 'más rezago educativo', menos: 'menos rezago educativo' },
+  { variable: 'Duración de la jornada laboral', label: 'Duración de la jornada laboral', mas: 'jornadas laborales más largas', menos: 'jornadas laborales más cortas' },
+  { variable: 'Brecha de ingresos', label: 'Brecha de ingresos', mas: 'mayor brecha de ingresos', menos: 'menor brecha de ingresos' },
+  { variable: 'Emprendedoras', label: 'Emprendedoras', mas: 'más emprendedoras', menos: 'menos emprendedoras' },
+  // El indicador mide la brecha en montos de crédito: un valor alto es menos inclusión.
+  { variable: 'Inclusión financiera', label: 'Inclusión financiera', mas: 'menor inclusión financiera', menos: 'mayor inclusión financiera' },
+  { variable: 'Acceso a servicios de salud', label: 'Sin acceso a servicios de salud', mas: 'más mujeres sin acceso a salud', menos: 'menos mujeres sin acceso a salud' },
+  { variable: 'Población de mujeres jóvenes', label: 'Población de mujeres jóvenes', mas: 'más mujeres jóvenes', menos: 'menos mujeres jóvenes' },
+  { variable: 'Mujeres jóvenes que hablan una lengua indígena', label: 'Mujeres que hablan una lengua indígena', mas: 'más hablantes de lengua indígena', menos: 'menos hablantes de lengua indígena' },
+  { variable: 'Mujeres con discapacidad', label: 'Mujeres con discapacidad', mas: 'más mujeres con discapacidad', menos: 'menos mujeres con discapacidad' },
+  { variable: 'Feminicidios', label: 'Feminicidios', mas: 'más feminicidios', menos: 'menos feminicidios' },
+  { variable: 'Delitos sexuales', label: 'Delitos sexuales', mas: 'más delitos sexuales', menos: 'menos delitos sexuales' }
+];
+const SCATTER_DEFAULT_X = 'Tasa de participación económica de las mujeres';
+const SCATTER_DEFAULT_Y = 'Informalidad';
+const SCATTER_NOTE = 'Nota: Las líneas punteadas indican el promedio simple de las alcaldías con información disponible. La correlación entre dos indicadores no implica causalidad.';
+
 const MONITOR_SITE_URL = 'https://imco.org.mx/monitor/mujeres-en-la-economia/';
 const MONITOR_SITE_TITLE = 'Monitor Mujeres en la Economía';
 // Parámetro de la URL que identifica la pestaña (?tab=<slug>). Lo leen tanto
@@ -1138,7 +1181,8 @@ function renderMapFallback(items, min, max) {
 // usa CDMX; la pestaña Entidad monta el mismo shell sin ella.
 function renderMexicoIndicatorMapShell({ compare = false } = {}) {
   const compareBtn = compare
-    ? '<button type="button" class="view-btn" data-view="compare">Comparar</button>'
+    ? `<button type="button" class="view-btn" data-view="compare">Comparar</button>
+       <button type="button" class="view-btn" data-view="scatter">Dispersión</button>`
     : '';
   const comparePicker = compare
     ? `<details class="compare-picker" hidden>
@@ -1149,7 +1193,26 @@ function renderMexicoIndicatorMapShell({ compare = false } = {}) {
           <div class="compare-picker-panel" role="group" aria-label="Selección de indicadores"></div>
         </details>`
     : '';
+  // Controles de la dispersión: reemplazan al <select> de un solo indicador.
+  const scatterControls = compare
+    ? `<div class="scatter-controls" hidden>
+          <label class="scatter-field">
+            <span>Eje horizontal (X)</span>
+            <select class="indicator-select scatter-select" data-axis="x"></select>
+          </label>
+          <button type="button" class="scatter-swap" title="Intercambiar ejes" aria-label="Intercambiar ejes">⇄</button>
+          <label class="scatter-field">
+            <span>Eje vertical (Y)</span>
+            <select class="indicator-select scatter-select" data-axis="y"></select>
+          </label>
+          <label class="scatter-field">
+            <span>Resaltar alcaldía</span>
+            <select class="indicator-select scatter-select" data-axis="highlight"></select>
+          </label>
+        </div>`
+    : '';
   const compareStage = compare ? '<div class="compare-stage" hidden></div>' : '';
+  const scatterStage = compare ? '<div class="scatter-stage" hidden></div>' : '';
   // Explicación de la vista: vive en la columna derecha, donde el lector ya está
   // buscando el contexto de lo que ve. Las descripciones de los indicadores van
   // plegadas porque con 6 seleccionados desplazan todo lo demás fuera de pantalla.
@@ -1173,6 +1236,21 @@ function renderMexicoIndicatorMapShell({ compare = false } = {}) {
           </details>
         </div>`
     : '';
+  // Explicación de la dispersión, en la columna derecha.
+  const scatterAside = compare
+    ? `<div class="scatter-aside" hidden>
+          <div class="compare-howto">
+            <h5>Cómo leer esta vista</h5>
+            <p>Cada <strong>punto</strong> es una alcaldía, ubicada según los dos indicadores elegidos.</p>
+            <p>Las <strong>líneas punteadas</strong> marcan el promedio simple de las alcaldías y dividen la gráfica en cuatro cuadrantes.</p>
+            <p class="compare-howto-actions">Pasa el cursor sobre un punto para ver sus valores. Haz clic para resaltar la alcaldía y ver su perfil completo, abajo.</p>
+          </div>
+          <details class="compare-what" open>
+            <summary><span>¿Qué miden estos indicadores?</span></summary>
+            <div class="compare-what-list scatter-what-list"></div>
+          </details>
+        </div>`
+    : '';
   return `
     <div class="mexico-map-layout">
       <div class="chart-wrap mexico-map-wrap">
@@ -1180,6 +1258,7 @@ function renderMexicoIndicatorMapShell({ compare = false } = {}) {
           <label class="indicator-select-label" for="indicator-select">Indicador</label>
           <select id="indicator-select" class="indicator-select"></select>
           ${comparePicker}
+          ${scatterControls}
           <div class="view-toggle" role="group" aria-label="Tipo de visualización">
             <button type="button" class="view-btn active" data-view="map">Mapa</button>
             <button type="button" class="view-btn" data-view="bars">Barras</button>
@@ -1190,6 +1269,7 @@ function renderMexicoIndicatorMapShell({ compare = false } = {}) {
           <svg class="chart-svg mexico-map-svg" role="img" aria-label="Mapa de México por entidad"></svg>
           <div class="bars-stage" hidden></div>
           ${compareStage}
+          ${scatterStage}
         </div>
 
         <div class="map-gradient">
@@ -1202,6 +1282,7 @@ function renderMexicoIndicatorMapShell({ compare = false } = {}) {
       <aside class="indicator-side">
         <h4 class="indicator-side-title"></h4>
         ${compareAside}
+        ${scatterAside}
         <div class="indicator-what-box">
           <h5>¿Qué mide?</h5>
           <p class="indicator-side-desc"></p>
@@ -1453,9 +1534,11 @@ async function attachMexicoIndicatorMap(container, payload) {
 // Mantiene la misma experiencia que Entidad, pero con datos de alcaldías.
 async function attachCdmxIndicatorMap(container, payload) {
   const records = Array.isArray(payload?.data) ? payload.data : (Array.isArray(payload) ? payload : []);
-  const rows = records.filter((r) =>
-    r && typeof r.Entidad === 'string' && typeof r.Variable === 'string' && Number.isFinite(r.Valor)
-  );
+  const rows = records
+    .filter((r) =>
+      r && typeof r.Entidad === 'string' && typeof r.Variable === 'string' && Number.isFinite(r.Valor)
+    )
+    .map((r) => (CDMX_AJUSTES[r.Variable] ? { ...r, ...CDMX_AJUSTES[r.Variable] } : r));
 
   const select = container.querySelector('#indicator-select');
   const svg = container.querySelector('.mexico-map-svg');
@@ -1476,11 +1559,19 @@ async function attachCdmxIndicatorMap(container, payload) {
   const comparePicker = container.querySelector('.compare-picker');
   const comparePickerPanel = container.querySelector('.compare-picker-panel');
   const comparePickerCount = container.querySelector('.compare-picker-count');
+  const compareWhatCount = container.querySelector('.compare-what-count');
+  const scatterControls = container.querySelector('.scatter-controls');
+  const scatterStage = container.querySelector('.scatter-stage');
+  const scatterAside = container.querySelector('.scatter-aside');
+  const scatterWhatList = container.querySelector('.scatter-what-list');
+  const scatterSelectX = container.querySelector('.scatter-select[data-axis="x"]');
+  const scatterSelectY = container.querySelector('.scatter-select[data-axis="y"]');
+  const scatterSelectHl = container.querySelector('.scatter-select[data-axis="highlight"]');
+  const scatterSwap = container.querySelector('.scatter-swap');
   const compareStage = container.querySelector('.compare-stage');
   const indicatorWhatBox = container.querySelector('.indicator-what-box');
   const compareAside = container.querySelector('.compare-aside');
   const compareWhatList = container.querySelector('.compare-what-list');
-  const compareWhatCount = container.querySelector('.compare-what-count');
   if (!rows.length || !select || !svg || !barsStage || !mapWrap || !indicatorSide || !sideTitle || !sideDesc || !sideMeta || !sideTop || !indicatorSource || !sideTopTitle || !entityProfileName || !entityProfileList) {
     container.innerHTML = '<div class="chart-wrap">No hay datos disponibles para el mapa de alcaldías.</div>';
     return;
@@ -1547,10 +1638,19 @@ async function attachCdmxIndicatorMap(container, payload) {
     }];
   }));
 
-  // Estado de la vista Comparar.
+  // Estado de la vista Comparar (matriz).
   let selectedIndicators = COMPARE_DEFAULT_INDICATORS.filter((v) => metaByVariable.has(v));
   if (!selectedIndicators.length) selectedIndicators = variables.slice(0, 3);
   let compareSort = { variable: selectedIndicators[0] || null, dir: 'desc' };
+
+  // Estado de la vista Dispersión.
+  const scatterOptions = SCATTER_INDICATORS.filter((s) => metaByVariable.has(s.variable));
+  const scatterConfig = new Map(scatterOptions.map((s) => [s.variable, s]));
+  let scatterX = scatterConfig.has(SCATTER_DEFAULT_X) ? SCATTER_DEFAULT_X : scatterOptions[0]?.variable;
+  let scatterY = scatterConfig.has(SCATTER_DEFAULT_Y) && SCATTER_DEFAULT_Y !== scatterX
+    ? SCATTER_DEFAULT_Y
+    : scatterOptions.find((s) => s.variable !== scatterX)?.variable;
+  let scatterHighlight = '';
 
   // Perfil completo de la alcaldía seleccionada. Lo comparten las tres vistas:
   // el clic en un estado del mapa, en una barra o en una fila de la matriz lo
@@ -1571,7 +1671,6 @@ async function attachCdmxIndicatorMap(container, payload) {
 
   const renderIndicator = (variable) => {
     const normalizedVariable = normalizeCountry(variable);
-    const isSexualOffenses = normalizedVariable.includes('delitos sexuales');
     const subset = rows.filter((r) => r.Variable === variable);
     const byEntity = new Map(subset.map((r) => [normalizeAlcaldiaName(r.Entidad), Number(r.Valor)]));
     const values = subset.map((r) => Number(r.Valor));
@@ -1579,18 +1678,14 @@ async function attachCdmxIndicatorMap(container, payload) {
     const max = Math.max(...values);
     const description = subset.find((r) => typeof r.Que_mide === 'string' && r.Que_mide.trim())?.Que_mide || 'Sin descripción.';
     const unit = subset.find((r) => typeof r.Unidad === 'string' && r.Unidad.trim())?.Unidad || 'Valor';
-    const normalizedUnit = unit.toLowerCase();
     const showIntegerValues = normalizedVariable.includes('permiso de paternidad')
       || normalizedVariable.includes('permisos de paternidad');
     const formatIndicatorValue = (value) => showIntegerValues ? String(Math.round(value)) : value.toFixed(1);
     const formatMapValue = (value) => showIntegerValues ? String(Math.round(value)) : value.toFixed(2);
     const source = subset.find((r) => typeof r.Fuente === 'string' && r.Fuente.trim())?.Fuente || '';
-    const hidePercentSymbol = shouldHidePercentSymbol(variable);
-    const unitSymbol = isSexualOffenses
-      ? ''
-      : hidePercentSymbol
-        ? ''
-      : (normalizedUnit.includes('porcent') || normalizedUnit.includes('tasa')) ? '%' : '';
+    // Misma regla de unidad que el perfil de la alcaldía: % en porcentajes,
+    // " h" en horas y nada en tasas por 100 mil.
+    const unitSymbol = resolveUnitSymbol(variable, unit);
     if (mapGradientLabels.length >= 2 && Number.isFinite(min) && Number.isFinite(max)) {
       mapGradientLabels[0].textContent = `${formatIndicatorValue(min)}${unitSymbol}`;
       mapGradientLabels[1].textContent = `${formatIndicatorValue(max)}${unitSymbol}`;
@@ -1608,7 +1703,7 @@ async function attachCdmxIndicatorMap(container, payload) {
     }
 
     const mapVisible = selectedView === 'map';
-    setIndicatorStageView(svg, barsStage, selectedView, compareStage);
+    setIndicatorStageView(svg, barsStage, selectedView, compareStage, scatterStage);
 
     if (mapVisible) {
       const paths = features.map((feature) => {
@@ -1741,7 +1836,7 @@ async function attachCdmxIndicatorMap(container, payload) {
   // del valor absoluto: es la única forma honesta de poner lado a lado columnas
   // en porcentaje, en horas y en tasas por 100 mil.
   const renderCompare = () => {
-    setIndicatorStageView(svg, barsStage, 'compare', compareStage);
+    setIndicatorStageView(svg, barsStage, 'compare', compareStage, scatterStage);
     svg.innerHTML = '';
     barsStage.innerHTML = '';
 
@@ -1880,22 +1975,272 @@ async function attachCdmxIndicatorMap(container, payload) {
     });
   }
 
+  // ── Vista Dispersión: dos indicadores, un punto por alcaldía ────────────────────────
+  // Valor con su unidad: % y horas como símbolo; las tasas, en palabras.
+  const scatterValue = (meta, value) => {
+    const isRate = /100 mil/i.test(meta.unit || '');
+    return `${value.toFixed(1)}${meta.symbol}${isRate ? ' por cada 100 mil mujeres' : ''}`;
+  };
+  const scatterAxisTitle = (config, meta) => {
+    const u = String(meta.unit || '').toLowerCase();
+    const unit = u.includes('100 mil')
+      ? 'por cada 100 mil mujeres'
+      : u.includes('hora') ? 'horas a la semana' : meta.symbol === '%' ? '%' : '';
+    return unit ? `${config.label} (${unit})` : config.label;
+  };
+  // Escala "redonda": desde 0, o desde el mínimo si hay negativos (brecha de
+  // ingresos), hasta el siguiente múltiplo del paso por encima del máximo.
+  const scatterScale = (values) => {
+    const min = Math.min(...values);
+    const max = Math.max(...values);
+    const from = Math.min(0, min);
+    const raw = ((max - from) || Math.abs(max) || 1) / 5;
+    const magnitude = 10 ** Math.floor(Math.log10(raw));
+    const step = [1, 2, 2.5, 5, 10].map((f) => f * magnitude).find((s) => s >= raw);
+    const lo = from < 0 ? Math.floor(from / step) * step : 0;
+    const hi = Math.max(Math.ceil(max / step) * step, lo + step);
+    const ticks = [];
+    for (let v = lo; v <= hi + step / 1000; v += step) ticks.push(Number(v.toFixed(6)));
+    return { lo, hi, ticks };
+  };
+  const scatterMean = (meta) => {
+    const values = Array.from(meta.byEntity.values());
+    return values.reduce((sum, v) => sum + v, 0) / values.length;
+  };
+
+  // Menús de ejes y de alcaldía resaltada. El indicador de un eje se desactiva
+  // en el otro para que nunca se grafique un indicador contra sí mismo.
+  const renderScatterControls = () => {
+    if (!scatterSelectX || !scatterSelectY || !scatterSelectHl) return;
+    const optionsExcept = (taken) => scatterOptions
+      .map((s) => `<option value="${escapeHtml(s.variable)}"${s.variable === taken ? ' disabled' : ''}>${escapeHtml(s.label)}</option>`)
+      .join('');
+    scatterSelectX.innerHTML = optionsExcept(scatterY);
+    scatterSelectX.value = scatterX;
+    scatterSelectY.innerHTML = optionsExcept(scatterX);
+    scatterSelectY.value = scatterY;
+    scatterSelectHl.innerHTML = '<option value="">Ninguna</option>'
+      + allEntities.map(([key, name]) => `<option value="${escapeHtml(key)}">${escapeHtml(name)}</option>`).join('');
+    scatterSelectHl.value = scatterHighlight;
+  };
+
+  // Panel lateral: descripciones de los dos indicadores, cobertura y fuente.
+  const renderScatterSide = (plottedKeys) => {
+    const mx = metaByVariable.get(scatterX);
+    const my = metaByVariable.get(scatterY);
+    const cx = scatterConfig.get(scatterX);
+    const cy = scatterConfig.get(scatterY);
+    sideTitle.textContent = `${cx.label} vs. ${cy.label}`;
+    if (scatterWhatList) {
+      scatterWhatList.innerHTML = [[cx, mx], [cy, my]]
+        .map(([c, m]) => `<p class="compare-desc-item"><strong>${escapeHtml(c.label)}.</strong> ${escapeHtml(m.description)}</p>`)
+        .join('');
+    }
+
+    const missing = allEntities.filter(([key]) => !plottedKeys.has(key)).map(([, name]) => name);
+    sideMeta.textContent = missing.length
+      ? `Se muestran ${entityCount - missing.length} de ${entityCount} alcaldías. Sin dato en alguno de los dos indicadores: ${missing.join(', ')}.`
+      : `Se muestran las ${entityCount} alcaldías.`;
+
+    // Nota y fuente en renglones separados. Si los indicadores vienen de
+    // fuentes distintas, se indica la de cada uno.
+    const clean = (text) => String(text || '').trim().replace(/^fuente:\s*/i, '').replace(/\.\s*$/, '');
+    const srcX = clean(mx.source);
+    const srcY = clean(my.source);
+    let fuente = '';
+    if (srcX && srcY && srcX !== srcY) {
+      fuente = `Fuente: ${cx.label}: ${srcX}. ${cy.label}: ${srcY}.`;
+    } else if (srcX || srcY) {
+      fuente = `Fuente: ${srcX || srcY}.`;
+    }
+    indicatorSource.innerHTML = [SCATTER_NOTE, fuente].filter(Boolean).map(escapeHtml).join('<br>');
+    indicatorSource.hidden = false;
+
+    if (!selectedKey && allEntities.length) selectedKey = allEntities[0][0];
+    renderEntityProfile(allEntities[0]?.[1]);
+  };
+
+  const setScatterHighlight = (key) => {
+    scatterHighlight = key;
+    if (key) selectedKey = key;
+    if (scatterSelectHl) scatterSelectHl.value = key;
+    renderScatter();
+  };
+
+  const renderScatter = () => {
+    setIndicatorStageView(svg, barsStage, 'scatter', compareStage, scatterStage);
+    svg.innerHTML = '';
+    barsStage.innerHTML = '';
+
+    const mx = metaByVariable.get(scatterX);
+    const my = metaByVariable.get(scatterY);
+    const cx = scatterConfig.get(scatterX);
+    const cy = scatterConfig.get(scatterY);
+    if (!mx || !my || !cx || !cy) {
+      scatterStage.innerHTML = '<p class="compare-empty">No hay indicadores suficientes para comparar.</p>';
+      return;
+    }
+
+    const points = allEntities
+      .map(([key, name]) => ({ key, name, x: mx.byEntity.get(key), y: my.byEntity.get(key) }))
+      .filter((p) => Number.isFinite(p.x) && Number.isFinite(p.y));
+    const plottedKeys = new Set(points.map((p) => p.key));
+    if (scatterHighlight && !plottedKeys.has(scatterHighlight)) scatterHighlight = '';
+
+    // Cuadrantes: X alto a la derecha, Y alto arriba.
+    const cap = (text) => text.charAt(0).toUpperCase() + text.slice(1);
+    const quadrant = (xText, yText) => escapeHtml(`${cap(xText)} y ${yText}`);
+
+    scatterStage.innerHTML = `
+      <div class="scatter">
+        <div class="scatter-band top">
+          <span class="scatter-quad">${quadrant(cx.menos, cy.mas)}</span>
+          <span class="scatter-quad">${quadrant(cx.mas, cy.mas)}</span>
+        </div>
+        <svg class="scatter-svg" role="img"
+             aria-label="${escapeHtml(`Dispersión de ${cx.label} contra ${cy.label} en ${points.length} alcaldías de la Ciudad de México`)}"></svg>
+        <div class="scatter-band bottom">
+          <span class="scatter-quad">${quadrant(cx.menos, cy.menos)}</span>
+          <span class="scatter-quad">${quadrant(cx.mas, cy.menos)}</span>
+        </div>
+      </div>`;
+
+    // La gráfica se dibuja al tamaño real del espacio disponible (1 unidad = 1 px)
+    // para que el texto conserve su tamaño y las bandas se alineen con el área de puntos.
+    const plot = scatterStage.querySelector('.scatter-svg');
+    const box = plot.getBoundingClientRect();
+    const W = Math.max(280, Math.round(box.width));
+    const H = Math.max(200, Math.round(box.height));
+    const m = { top: 10, right: 18, bottom: 46, left: 60 };
+    const plotW = W - m.left - m.right;
+    const plotH = H - m.top - m.bottom;
+    // En pantallas angostas las bandas usan todo el ancho para que el texto quepa.
+    const alignBands = W >= 520;
+    scatterStage.querySelectorAll('.scatter-band').forEach((band) => {
+      band.style.paddingLeft = alignBands ? `${m.left}px` : '0';
+      band.style.paddingRight = alignBands ? `${m.right}px` : '0';
+    });
+
+    const sx = scatterScale(Array.from(mx.byEntity.values()));
+    const sy = scatterScale(Array.from(my.byEntity.values()));
+    const X = (v) => m.left + ((v - sx.lo) / (sx.hi - sx.lo)) * plotW;
+    const Y = (v) => m.top + plotH - ((v - sy.lo) / (sy.hi - sy.lo)) * plotH;
+    const tick = (v) => String(Math.round(v * 100) / 100);
+
+    const grid = [
+      ...sx.ticks.map((v) => `<line class="scatter-grid${v === 0 ? ' zero' : ''}" x1="${X(v)}" x2="${X(v)}" y1="${m.top}" y2="${m.top + plotH}"/>
+        <text class="scatter-tick" x="${X(v)}" y="${m.top + plotH + 17}" text-anchor="middle">${tick(v)}</text>`),
+      ...sy.ticks.map((v) => `<line class="scatter-grid${v === 0 ? ' zero' : ''}" x1="${m.left}" x2="${m.left + plotW}" y1="${Y(v)}" y2="${Y(v)}"/>
+        <text class="scatter-tick" x="${m.left - 8}" y="${Y(v) + 4}" text-anchor="end">${tick(v)}</text>`)
+    ].join('');
+
+    const meanX = scatterMean(mx);
+    const meanY = scatterMean(my);
+    const means = `<line class="scatter-mean" x1="${X(meanX)}" x2="${X(meanX)}" y1="${m.top}" y2="${m.top + plotH}"/>
+      <line class="scatter-mean" x1="${m.left}" x2="${m.left + plotW}" y1="${Y(meanY)}" y2="${Y(meanY)}"/>`;
+
+    const titles = `<text class="scatter-axis-title" x="${m.left + plotW / 2}" y="${H - 6}" text-anchor="middle">${escapeHtml(scatterAxisTitle(cx, mx))}</text>
+      <text class="scatter-axis-title" transform="translate(14 ${m.top + plotH / 2}) rotate(-90)" text-anchor="middle">${escapeHtml(scatterAxisTitle(cy, my))}</text>`;
+
+    const dots = points
+      .filter((p) => p.key !== scatterHighlight)
+      .map((p) => `<circle class="scatter-dot" cx="${X(p.x)}" cy="${Y(p.y)}" r="6"/>`)
+      .join('');
+
+    // Solo se rotula la alcaldía resaltada; el nombre pasa a la izquierda del
+    // punto si a la derecha no cabe (ancho estimado: ~7.5 px por carácter).
+    let highlight = '';
+    const hp = points.find((p) => p.key === scatterHighlight);
+    if (hp) {
+      const px = X(hp.x);
+      const py = Y(hp.y);
+      const toLeft = px + 16 + hp.name.length * 7.5 > W - 2;
+      const ly = Math.min(Math.max(py + 4, m.top + 12), m.top + plotH - 4);
+      highlight = `<circle class="scatter-ring" cx="${px}" cy="${py}" r="11"/>
+        <circle class="scatter-dot is-highlight" cx="${px}" cy="${py}" r="7"/>
+        <text class="scatter-label" x="${toLeft ? px - 16 : px + 16}" y="${ly}" text-anchor="${toLeft ? 'end' : 'start'}">${escapeHtml(hp.name)}</text>`;
+    }
+
+    // Áreas de clic más grandes que el punto, encima de todo.
+    const hits = points
+      .map((p) => `<circle class="scatter-hit" cx="${X(p.x)}" cy="${Y(p.y)}" r="13" data-key="${escapeHtml(p.key)}"/>`)
+      .join('');
+
+    plot.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    plot.innerHTML = `${grid}${means}${titles}${dots}${highlight}${hits}`;
+
+    const byKey = new Map(points.map((p) => [p.key, p]));
+    plot.querySelectorAll('.scatter-hit').forEach((node) => {
+      const p = byKey.get(node.dataset.key);
+      node.addEventListener('mousemove', (event) => {
+        tooltip.innerHTML = `
+          <div class="chart-tooltip-title">${escapeHtml(p.name)}</div>
+          <div class="chart-tooltip-row"><span>${escapeHtml(cx.label)}: <strong>${escapeHtml(scatterValue(mx, p.x))}</strong></span></div>
+          <div class="chart-tooltip-row"><span>${escapeHtml(cy.label)}: <strong>${escapeHtml(scatterValue(my, p.y))}</strong></span></div>`;
+        tooltip.hidden = false;
+        positionSharedTooltip(tooltip, event.clientX, event.clientY);
+      });
+      node.addEventListener('mouseleave', () => { tooltip.hidden = true; });
+      node.addEventListener('click', () => {
+        tooltip.hidden = true;
+        track('entity_select', { entity: p.name, section: 'cdmx', view: 'scatter' });
+        setScatterHighlight(p.key);
+      });
+    });
+
+    renderScatterSide(plottedKeys);
+  };
+
+  const onScatterAxesChange = () => {
+    track('scatter_axes', { x: scatterX, y: scatterY, section: 'cdmx' });
+    renderScatterControls();
+    renderScatter();
+  };
+  scatterSelectX?.addEventListener('change', () => {
+    scatterX = scatterSelectX.value;
+    onScatterAxesChange();
+  });
+  scatterSelectY?.addEventListener('change', () => {
+    scatterY = scatterSelectY.value;
+    onScatterAxesChange();
+  });
+  scatterSwap?.addEventListener('click', () => {
+    [scatterX, scatterY] = [scatterY, scatterX];
+    onScatterAxesChange();
+  });
+  scatterSelectHl?.addEventListener('change', () => setScatterHighlight(scatterSelectHl.value));
+
+  // La gráfica se dibuja en píxeles reales: se vuelve a dibujar si cambia el ancho.
+  if (scatterStage && typeof ResizeObserver === 'function') {
+    let lastWidth = 0;
+    new ResizeObserver(([entry]) => {
+      const w = Math.round(entry.contentRect.width);
+      if (selectedView !== 'scatter' || !w || w === lastWidth) return;
+      lastWidth = w;
+      renderScatter();
+    }).observe(scatterStage);
+  }
+
   // ── Despachador de vistas ────────────────────────────────────────────────
   const applyViewMode = () => {
     const compareMode = selectedView === 'compare';
-    if (selectLabel) selectLabel.hidden = compareMode;
-    select.hidden = compareMode;
+    const scatterMode = selectedView === 'scatter';
+    const singleIndicator = !compareMode && !scatterMode;
+    if (selectLabel) selectLabel.hidden = !singleIndicator;
+    select.hidden = !singleIndicator;
     if (comparePicker) {
       comparePicker.hidden = !compareMode;
       if (!compareMode) comparePicker.open = false;
     }
-    // En Comparar, el "¿Qué mide?" de un solo indicador cede su lugar al bloque
-    // que explica la vista y agrupa las descripciones de los seleccionados.
-    if (indicatorWhatBox) indicatorWhatBox.hidden = compareMode;
+    if (scatterControls) scatterControls.hidden = !scatterMode;
+    // En Comparar y Dispersión, el "¿Qué mide?" de un solo indicador cede su
+    // lugar al bloque que explica cada vista.
+    if (indicatorWhatBox) indicatorWhatBox.hidden = !singleIndicator;
     if (compareAside) compareAside.hidden = !compareMode;
+    if (scatterAside) scatterAside.hidden = !scatterMode;
     // El ranking lateral y el gradiente describen un solo indicador.
-    if (sideTopTitle) sideTopTitle.hidden = compareMode;
-    if (sideTop) sideTop.hidden = compareMode;
+    if (sideTopTitle) sideTopTitle.hidden = !singleIndicator;
+    if (sideTop) sideTop.hidden = !singleIndicator;
   };
 
   const render = () => {
@@ -1903,6 +2248,9 @@ async function attachCdmxIndicatorMap(container, payload) {
     if (selectedView === 'compare') {
       renderPicker();
       renderCompare();
+    } else if (selectedView === 'scatter') {
+      renderScatterControls();
+      renderScatter();
     } else {
       renderIndicator(select.value);
     }
@@ -1911,7 +2259,7 @@ async function attachCdmxIndicatorMap(container, payload) {
   viewButtons.forEach((btn) => {
     btn.addEventListener('click', () => {
       const view = btn.dataset.view;
-      selectedView = view === 'bars' ? 'bars' : view === 'compare' ? 'compare' : 'map';
+      selectedView = ['bars', 'compare', 'scatter'].includes(view) ? view : 'map';
       viewButtons.forEach((b) => b.classList.toggle('active', b === btn));
       track('view_toggle', { view_type: selectedView, section: 'cdmx', variable: select.value });
       render();
@@ -2045,11 +2393,12 @@ function renderBarsStage(container, items, selectedKey, onSelect) {
 // Alterna visualización "Mapa" <-> "Barras", renderizando una sola a la vez.
 // `view` acepta 'map' | 'bars' | 'compare'. Sigue admitiendo el booleano que
 // usan los mapas de Entidad y STEM (true = mapa).
-function setIndicatorStageView(svg, barsStage, view, compareStage = null) {
+function setIndicatorStageView(svg, barsStage, view, compareStage = null, scatterStage = null) {
   const resolved = typeof view === 'boolean' ? (view ? 'map' : 'bars') : view;
   const mapVisible = resolved === 'map';
   const barsVisible = resolved === 'bars';
   const compareVisible = resolved === 'compare';
+  const scatterVisible = resolved === 'scatter';
 
   svg.hidden = !mapVisible;
   svg.style.display = mapVisible ? 'block' : 'none';
@@ -2059,11 +2408,16 @@ function setIndicatorStageView(svg, barsStage, view, compareStage = null) {
     compareStage.hidden = !compareVisible;
     compareStage.style.display = compareVisible ? 'flex' : 'none';
   }
+  if (scatterStage) {
+    scatterStage.hidden = !scatterVisible;
+    scatterStage.style.display = scatterVisible ? 'flex' : 'none';
+  }
 
   const mapWrap = svg.closest('.mexico-map-wrap');
   if (mapWrap) {
     mapWrap.classList.toggle('bars-view', barsVisible);
     mapWrap.classList.toggle('compare-view', compareVisible);
+    mapWrap.classList.toggle('scatter-view', scatterVisible);
   }
 }
 
@@ -2432,8 +2786,17 @@ function renderLineChart(data, options = {}) {
   }).join('');
 
   const skipStep = isNarrow ? Math.ceil(labels.length / 5) : Math.ceil(labels.length / 10);
+  const lastIndex = labels.length - 1;
   const xTicks = labels.map((label, i) => {
-    if (i % skipStep !== 0 && i !== labels.length - 1) return '';
+    const isLast = i === lastIndex;
+    if (!isLast && i % skipStep !== 0) return '';
+    // La última etiqueta siempre se muestra; se omite la etiqueta intermedia que
+    // quede demasiado cerca de ella para que no se encimen.
+    if (!isLast && lastIndex - i < skipStep * 0.6) return '';
+    // La última se alinea a la derecha para que no se corte en el borde.
+    if (isLast) {
+      return `<text x="${Math.min(x(i) + 26, width - 2)}" y="${height - 10}" font-size="13" fill="#7b809a" text-anchor="end">${label}</text>`;
+    }
     return `<text x="${x(i)}" y="${height - 10}" font-size="13" fill="#7b809a" text-anchor="middle">${label}</text>`;
   }).join('');
 

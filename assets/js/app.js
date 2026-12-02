@@ -213,6 +213,7 @@ const CDMX_COMMON_NOTE = 'Nota: No se presentan estimaciones para algunas alcald
 
 // Fuentes de geometría para mapas (mundo, México y CDMX).
 const WORLD_GEOJSON_URL = 'data/world.geojson';
+const MEXICO_GEOJSON_LOCAL = 'data/mexico.geojson';
 const MEXICO_GEOJSON_URL = 'https://raw.githubusercontent.com/angelnmara/geojson/master/mexicoHigh.json';
 const CDMX_GEOJSON_LOCAL = 'data/cdmx-alcaldia/cdmx_alcaldias_real.geojson';
 const CDMX_GEOJSON_URL = 'https://raw.githubusercontent.com/angelnmara/geojson/master/mexicoCityHigh.json';
@@ -1330,7 +1331,7 @@ async function attachMexicoIndicatorMap(container, payload) {
 
   let geojson;
   try {
-    geojson = await fetchJSON(MEXICO_GEOJSON_URL);
+    geojson = await fetchMexicoGeojson();
   } catch {
     container.querySelector('.mexico-map-stage').innerHTML = '<div class="chart-wrap">No fue posible cargar el mapa de México.</div>';
     return;
@@ -2271,6 +2272,15 @@ async function attachCdmxIndicatorMap(container, payload) {
   });
   render();
   syncIndicatorSideHeightToMap(mapWrap, indicatorSide);
+}
+
+// GeoJSON de entidades: copia local primero; la URL remota queda como respaldo.
+async function fetchMexicoGeojson() {
+  try {
+    return await fetchJSON(MEXICO_GEOJSON_LOCAL);
+  } catch {
+    return fetchJSON(MEXICO_GEOJSON_URL);
+  }
 }
 
 function extractMexicoFeatures(geojson) {
@@ -3617,7 +3627,7 @@ async function attachStemMap(container, data, graphId) {
 
   let geojson;
   try {
-    geojson = await fetchJSON(MEXICO_GEOJSON_URL);
+    geojson = await fetchMexicoGeojson();
   } catch {
     container.innerHTML = '<div class="chart-wrap">No fue posible cargar el mapa de México.</div>';
     return;

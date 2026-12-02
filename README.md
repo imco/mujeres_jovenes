@@ -116,7 +116,7 @@ Puntos clave:
 
 GeoJSON usados:
 - Mundo: `public/data/world.geojson` (local)
-- Entidad: URL remota (`MEXICO_GEOJSON_URL`)
+- Entidad: `public/data/mexico.geojson` (local; `MEXICO_GEOJSON_URL` como respaldo remoto)
 - CDMX: `public/data/cdmx-alcaldia/cdmx_alcaldias_real.geojson` (local)
 
 ## 6) Ajustar tooltips
@@ -253,6 +253,23 @@ Qué pasa cuando agregas/actualizas fuentes en el config:
    - Sobrescribe los JSON destino en `public/data/...`.
 3. El sitio se actualiza al recargar localmente (`npm run dev`) o después de hacer commit + deploy.
 4. Si una fuente falla (permisos, `gid` incorrecto o columnas distintas), esa fuente no se actualiza.
+
+### Brecha salarial (`npm run data:brecha`)
+
+Genera `public/data/brecha-salarial/monitor_brecha.json`. Acepta dos fuentes:
+
+```bash
+# JSON ya armado (forma preferida): toma el más reciente de scripts/sources/brecha/monitor_brecha_*.json
+npm run data:brecha
+# o un archivo específico
+npm run data:brecha -- ruta/monitor_brecha_4T2026.json
+
+# Desde los Excel (Base_monitor_brecha_*.xlsx + Cortes y textos_*.xlsx)
+npm run data:brecha -- --excel
+```
+
+El JSON debe tener las llaves `meta` (con `periodo`), `nacional`, `cortes`, `unicos`, `combinados` y `textos`; el script las valida antes de escribir.
+También puede copiarse directamente el JSON a `public/data/brecha-salarial/monitor_brecha.json`: el sitio lo lee tal cual.
 
 Cómo funciona:
 1. Configuras cada fuente en `scripts/data-sources.config.json`.

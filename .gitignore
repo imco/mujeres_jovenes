@@ -10,3 +10,7 @@ dist/
 # Credenciales — nunca subir
 scripts/sa-sheets-key.json
 .codex
+
+# Archivos de bloqueo de LibreOffice/Office
+.~lock.*
+~$*

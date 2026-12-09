@@ -86,8 +86,8 @@ const TABS = [
     title: 'Mujeres jóvenes en la CDMX',
     pill: 'Alcaldías CDMX',
     downloadLabel: 'Descargas las boletas',
-    downloadHref: 'https://imco.org.mx/monitor/wp-content/uploads/2026/02/Boletas_Mujeres-CDMX-2025_22092025.pdf',
-    downloadFilename: 'Boletas_Mujeres-CDMX-2025_22092025.pdf',
+    downloadHref: 'https://imco.org.mx/wp-content/uploads/2026/12/Boletas_Mujeres-CDMX-2026.pdf',
+    downloadFilename: 'Boletas_Mujeres-CDMX-2026.pdf',
     sections: [
       {
         key: 'mapa-indicadores-cdmx',

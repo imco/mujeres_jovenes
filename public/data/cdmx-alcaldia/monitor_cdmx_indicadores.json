@@ -8,7 +8,7 @@
       "Valor": 19.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -16,7 +16,7 @@
       "Valor": 15.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -24,7 +24,7 @@
       "Valor": 4,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -32,7 +32,7 @@
       "Valor": 1.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -40,7 +40,7 @@
       "Valor": 9.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -48,7 +48,7 @@
       "Valor": 6.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -56,14 +56,14 @@
       "Valor": 15.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "Feminicidios",
       "Valor": 0.9,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -71,7 +71,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 120.4,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -80,23 +80,23 @@
       "Valor": 47.1,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "Duración de la jornada laboral",
       "Valor": 41.6,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "Brecha de ingresos",
       "Valor": 10.6,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -104,7 +104,7 @@
       "Valor": 31.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Azcapotzalco",
@@ -128,7 +128,7 @@
       "Valor": 6.2,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -136,7 +136,7 @@
       "Valor": 19.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -144,7 +144,7 @@
       "Valor": 14.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -152,7 +152,7 @@
       "Valor": 6.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -160,7 +160,7 @@
       "Valor": 3.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -168,7 +168,7 @@
       "Valor": 11.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -176,7 +176,7 @@
       "Valor": 5.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -184,14 +184,14 @@
       "Valor": 21.8,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "Feminicidios",
       "Valor": 0.9,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -199,7 +199,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 125.1,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -208,23 +208,23 @@
       "Valor": 47,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "Duración de la jornada laboral",
       "Valor": 39.5,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "Brecha de ingresos",
       "Valor": 5.3,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -232,7 +232,7 @@
       "Valor": 38.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
@@ -256,7 +256,7 @@
       "Valor": 2.9,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -264,7 +264,7 @@
       "Valor": 25,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -272,7 +272,7 @@
       "Valor": 18.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -280,7 +280,7 @@
       "Valor": 3.3,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -288,7 +288,7 @@
       "Valor": 1.8,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -296,7 +296,7 @@
       "Valor": 18.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -304,7 +304,7 @@
       "Valor": 9.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -312,14 +312,14 @@
       "Valor": 17.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Delitos sexuales",
       "Valor": 107.3,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -328,23 +328,23 @@
       "Valor": 65.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Duración de la jornada laboral",
       "Valor": 36.4,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Brecha de ingresos",
       "Valor": 13.8,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -352,7 +352,7 @@
       "Valor": 39.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
@@ -376,7 +376,7 @@
       "Valor": 6.2,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -384,7 +384,7 @@
       "Valor": 21.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -392,7 +392,7 @@
       "Valor": 18.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -400,7 +400,7 @@
       "Valor": 4.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -408,7 +408,7 @@
       "Valor": 2.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -416,7 +416,7 @@
       "Valor": 13.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -424,7 +424,7 @@
       "Valor": 12.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -432,7 +432,7 @@
       "Valor": 25,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -447,7 +447,7 @@
       "Variable": "Feminicidios",
       "Valor": 0.7,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -455,24 +455,8 @@
       "Variable": "Delitos sexuales",
       "Valor": 137.6,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
-    },
-    {
-      "Entidad": "Gustavo A. Madero",
-      "Variable": "Horas promedio destinadas a las tareas del hogar",
-      "Valor": 11.7,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a tareas del hogar.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
-    },
-    {
-      "Entidad": "Gustavo A. Madero",
-      "Variable": "Horas promedio destinadas a los cuidados",
-      "Valor": 25.9,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades de cuidado.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -480,23 +464,23 @@
       "Valor": 44.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
       "Variable": "Duración de la jornada laboral",
       "Valor": 41,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
       "Variable": "Brecha de ingresos",
       "Valor": 8.8,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -504,7 +488,7 @@
       "Valor": 37.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
@@ -536,7 +520,7 @@
       "Valor": 8.9,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -544,7 +528,7 @@
       "Valor": 19.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -552,7 +536,7 @@
       "Valor": 17.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -560,7 +544,7 @@
       "Valor": 3.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -568,7 +552,7 @@
       "Valor": 2.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -576,7 +560,7 @@
       "Valor": 11.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -584,7 +568,7 @@
       "Valor": 20.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -592,14 +576,14 @@
       "Valor": 18.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "Feminicidios",
       "Valor": 1.4,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -607,7 +591,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 144.2,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -616,23 +600,23 @@
       "Valor": 56.7,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "Duración de la jornada laboral",
       "Valor": 38.5,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "Brecha de ingresos",
       "Valor": 1.9,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -640,7 +624,7 @@
       "Valor": 40.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
@@ -664,7 +648,7 @@
       "Valor": 16.8,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -672,7 +656,7 @@
       "Valor": 21.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -680,7 +664,7 @@
       "Valor": 23.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -688,7 +672,7 @@
       "Valor": 5.6,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -696,7 +680,7 @@
       "Valor": 2.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -704,7 +688,7 @@
       "Valor": 18.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -712,7 +696,7 @@
       "Valor": 17.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -720,7 +704,7 @@
       "Valor": 31.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -735,7 +719,7 @@
       "Variable": "Feminicidios",
       "Valor": 1.6,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -743,24 +727,8 @@
       "Variable": "Delitos sexuales",
       "Valor": 135.1,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
-    },
-    {
-      "Entidad": "Iztapalapa",
-      "Variable": "Horas promedio destinadas a las tareas del hogar",
-      "Valor": 11.6,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a tareas del hogar.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
-    },
-    {
-      "Entidad": "Iztapalapa",
-      "Variable": "Horas promedio destinadas a los cuidados",
-      "Valor": 29.8,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades de cuidado.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -768,23 +736,23 @@
       "Valor": 40.8,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
       "Variable": "Duración de la jornada laboral",
       "Valor": 37.7,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
       "Variable": "Brecha de ingresos",
       "Valor": 7.2,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -792,7 +760,7 @@
       "Valor": 57,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
@@ -824,7 +792,7 @@
       "Valor": 17.2,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -832,7 +800,7 @@
       "Valor": 20.8,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -840,7 +808,7 @@
       "Valor": 21.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -848,7 +816,7 @@
       "Valor": 4.5,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -856,7 +824,7 @@
       "Valor": 2.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -864,7 +832,7 @@
       "Valor": 18,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -872,7 +840,7 @@
       "Valor": 14.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -880,14 +848,14 @@
       "Valor": 19.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "Delitos sexuales",
       "Valor": 119.7,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -896,23 +864,23 @@
       "Valor": 54.1,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "Duración de la jornada laboral",
       "Valor": 38.2,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "Brecha de ingresos",
       "Valor": 9.5,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -920,7 +888,7 @@
       "Valor": 56.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
@@ -944,7 +912,7 @@
       "Valor": 14.5,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -952,7 +920,7 @@
       "Valor": 22.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -960,7 +928,7 @@
       "Valor": 30.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -968,7 +936,7 @@
       "Valor": 15.2,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -976,7 +944,7 @@
       "Valor": 2.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -984,7 +952,7 @@
       "Valor": 22.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -992,7 +960,7 @@
       "Valor": 13.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -1000,7 +968,7 @@
       "Valor": 26.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -1015,7 +983,7 @@
       "Variable": "Feminicidios",
       "Valor": 5,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1023,24 +991,8 @@
       "Variable": "Delitos sexuales",
       "Valor": 139.5,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
-    },
-    {
-      "Entidad": "Milpa Alta",
-      "Variable": "Horas promedio destinadas a las tareas del hogar",
-      "Valor": 15.4,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a tareas del hogar.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
-    },
-    {
-      "Entidad": "Milpa Alta",
-      "Variable": "Horas promedio destinadas a los cuidados",
-      "Valor": 29,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades de cuidado.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -1048,23 +1000,23 @@
       "Valor": 49.5,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
       "Variable": "Duración de la jornada laboral",
       "Valor": 37.5,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
       "Variable": "Brecha de ingresos",
       "Valor": 12.1,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -1072,7 +1024,7 @@
       "Valor": 76.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
@@ -1096,7 +1048,7 @@
       "Valor": 27,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1104,7 +1056,7 @@
       "Valor": 20.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1112,7 +1064,7 @@
       "Valor": 18,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1120,7 +1072,7 @@
       "Valor": 4.1,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1128,7 +1080,7 @@
       "Valor": 2.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1136,7 +1088,7 @@
       "Valor": 15.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1144,7 +1096,7 @@
       "Valor": 9.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1152,14 +1104,14 @@
       "Valor": 17.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "Feminicidios",
       "Valor": 1.2,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1167,7 +1119,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 136.3,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1176,23 +1128,23 @@
       "Valor": 40.6,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "Duración de la jornada laboral",
       "Valor": 35.3,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "Brecha de ingresos",
       "Valor": 4.3,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1200,7 +1152,7 @@
       "Valor": 47.8,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
@@ -1224,7 +1176,7 @@
       "Valor": 4.6,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1232,7 +1184,7 @@
       "Valor": 22.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1240,7 +1192,7 @@
       "Valor": 25.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1248,7 +1200,7 @@
       "Valor": 7.6,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1256,7 +1208,7 @@
       "Valor": 3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1264,7 +1216,7 @@
       "Valor": 19.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1272,7 +1224,7 @@
       "Valor": 23.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1280,14 +1232,14 @@
       "Valor": 25.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "Feminicidios",
       "Valor": 2,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1295,7 +1247,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 124.8,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1304,23 +1256,23 @@
       "Valor": 49,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "Duración de la jornada laboral",
       "Valor": 40.1,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "Brecha de ingresos",
       "Valor": 8.7,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1328,7 +1280,7 @@
       "Valor": 53.9,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
@@ -1352,7 +1304,7 @@
       "Valor": 10.1,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1360,7 +1312,7 @@
       "Valor": 20.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1368,7 +1320,7 @@
       "Valor": 18.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1376,7 +1328,7 @@
       "Valor": 5.3,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1384,7 +1336,7 @@
       "Valor": 3.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1392,7 +1344,7 @@
       "Valor": 15.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1400,7 +1352,7 @@
       "Valor": 18.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1408,7 +1360,7 @@
       "Valor": 22.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1423,7 +1375,7 @@
       "Variable": "Feminicidios",
       "Valor": 1.1,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1431,24 +1383,8 @@
       "Variable": "Delitos sexuales",
       "Valor": 117.3,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
-    },
-    {
-      "Entidad": "Tlalpan",
-      "Variable": "Horas promedio destinadas a las tareas del hogar",
-      "Valor": 12.2,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a tareas del hogar.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
-    },
-    {
-      "Entidad": "Tlalpan",
-      "Variable": "Horas promedio destinadas a los cuidados",
-      "Valor": 42.9,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades de cuidado.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1456,23 +1392,23 @@
       "Valor": 45.2,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
       "Variable": "Duración de la jornada laboral",
       "Valor": 37.6,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
       "Variable": "Brecha de ingresos",
       "Valor": 7.6,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1480,7 +1416,7 @@
       "Valor": 50.8,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
@@ -1512,7 +1448,7 @@
       "Valor": 12.2,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1520,7 +1456,7 @@
       "Valor": 22.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1528,7 +1464,7 @@
       "Valor": 22.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1536,7 +1472,7 @@
       "Valor": 9.1,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1544,7 +1480,7 @@
       "Valor": 3.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1552,7 +1488,7 @@
       "Valor": 17.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1560,7 +1496,7 @@
       "Valor": 22.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1568,7 +1504,7 @@
       "Valor": 23.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1583,7 +1519,7 @@
       "Variable": "Feminicidios",
       "Valor": 1.8,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1591,24 +1527,8 @@
       "Variable": "Delitos sexuales",
       "Valor": 107.2,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
-    },
-    {
-      "Entidad": "Xochimilco",
-      "Variable": "Horas promedio destinadas a las tareas del hogar",
-      "Valor": 10.4,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a tareas del hogar.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
-    },
-    {
-      "Entidad": "Xochimilco",
-      "Variable": "Horas promedio destinadas a los cuidados",
-      "Valor": 17.6,
-      "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades de cuidado.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ingreso y Gastos de los Hogares (ENIGH), INEGI (2024)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1616,23 +1536,23 @@
       "Valor": 38.1,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
       "Variable": "Duración de la jornada laboral",
       "Valor": 38.4,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
       "Variable": "Brecha de ingresos",
       "Valor": 8.5,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1640,7 +1560,7 @@
       "Valor": 55.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
@@ -1672,7 +1592,7 @@
       "Valor": 15.8,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1680,7 +1600,7 @@
       "Valor": 15.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1688,7 +1608,7 @@
       "Valor": 5.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1696,7 +1616,7 @@
       "Valor": 4.5,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1704,7 +1624,7 @@
       "Valor": 3.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1712,7 +1632,7 @@
       "Valor": 3.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1720,7 +1640,7 @@
       "Valor": 8.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1728,14 +1648,14 @@
       "Valor": 17.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "Feminicidios",
       "Valor": 2.1,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1743,7 +1663,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 162.5,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1752,23 +1672,23 @@
       "Valor": 49.8,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "Duración de la jornada laboral",
       "Valor": 41.8,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "Brecha de ingresos",
       "Valor": 5.2,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1776,7 +1696,7 @@
       "Valor": 39.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
@@ -1800,7 +1720,7 @@
       "Valor": 4.1,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1808,7 +1728,7 @@
       "Valor": 19.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1816,7 +1736,7 @@
       "Valor": 13,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1824,7 +1744,7 @@
       "Valor": 6.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1832,7 +1752,7 @@
       "Valor": 3.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1840,7 +1760,7 @@
       "Valor": 9.1,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1848,7 +1768,7 @@
       "Valor": 14.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1856,14 +1776,14 @@
       "Valor": 20.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "Feminicidios",
       "Valor": 3.6,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1871,7 +1791,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 370.8,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1880,23 +1800,23 @@
       "Valor": 59.8,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "Duración de la jornada laboral",
       "Valor": 43.4,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "Brecha de ingresos",
       "Valor": 14,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1904,7 +1824,7 @@
       "Valor": 52.6,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
@@ -1928,7 +1848,7 @@
       "Valor": 18.7,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -1936,7 +1856,7 @@
       "Valor": 19,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -1944,7 +1864,7 @@
       "Valor": 12.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -1952,7 +1872,7 @@
       "Valor": 5.5,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -1960,7 +1880,7 @@
       "Valor": 2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -1968,7 +1888,7 @@
       "Valor": 10.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -1976,7 +1896,7 @@
       "Valor": 9.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -1984,14 +1904,14 @@
       "Valor": 15.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "Feminicidios",
       "Valor": 0.9,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -1999,7 +1919,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 178.3,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -2008,23 +1928,23 @@
       "Valor": 46.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "Duración de la jornada laboral",
       "Valor": 39,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "Brecha de ingresos",
       "Valor": 6.1,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -2032,7 +1952,7 @@
       "Valor": 23.8,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
@@ -2056,7 +1976,7 @@
       "Valor": 5.3,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2064,7 +1984,7 @@
       "Valor": 19.8,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2072,7 +1992,7 @@
       "Valor": 22.5,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con hijos respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2080,7 +2000,7 @@
       "Valor": 4.7,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2088,7 +2008,7 @@
       "Valor": 2.3,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con discapacidad respecto al total de la población de mujeres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2096,7 +2016,7 @@
       "Valor": 15.4,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años con rezago educativo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2104,7 +2024,7 @@
       "Valor": 14.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no estudian ni tienen un empleo respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2112,14 +2032,14 @@
       "Valor": 20.2,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años sin acceso a servicios médicos o de salud pública y/o privada respecto a la población en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "Feminicidios",
       "Valor": 1.3,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -2127,7 +2047,7 @@
       "Variable": "Delitos sexuales",
       "Valor": 147,
       "Que_mide": "Carpetas de investigación de delitos de acoso y abuso sexual por cada 100 mil mujeres.",
-      "Unidad": "Porcentaje",
+      "Unidad": "Tasa por cada 100 mil mujeres",
       "Fuente": "Observatorio Nacional Ciudadano con datos del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y Conapo (2024)"
     },
     {
@@ -2136,23 +2056,23 @@
       "Valor": 54.8,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que tienen un empleo o que buscan uno respecto a la población total en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "Duración de la jornada laboral",
       "Valor": 38.4,
       "Que_mide": "Horas promedio a la semana que dedican las mujeres entre 15 y 29 años a actividades remuneradas.",
-      "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Unidad": "Horas a la semana",
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "Brecha de ingresos",
       "Valor": 3.9,
-      "Que_mide": "Valor absoluto de la diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
+      "Que_mide": "Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.",
       "Unidad": "Porcentaje",
-      "Fuente": "Censo de Población y Vivienda (2020)"
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2160,7 +2080,7 @@
       "Valor": 40.7,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años ocupadas en trabajos dentro del sector informal respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2184,775 +2104,775 @@
       "Valor": 19.1,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
       "Unidad": "Porcentaje",
-      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2024)"
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 64.7,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 61.6,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 59.5,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 71.6,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 70.5,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 73.5,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 68.8,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 71.7,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 69.1,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 76.7,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 61,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 73.8,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 52.6,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 61.7,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 55.3,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "Mujeres que usan transporte público",
       "Valor": 67.2,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que usan transporte público para ir a la escuela o al trabajo, respecto a las mujeres en ese rango de edad que se trasladan a la escuela o al trabajo.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 13.9,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 12.2,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 26.2,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 26.7,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 19.7,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 27.9,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 31.8,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 48.6,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 30.7,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 34,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 23.7,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 41.5,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 10.1,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 12,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 14.4,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "Tiempo de traslado a la escuela",
       "Valor": 17.8,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda a la escuela, respecto a las mujeres en ese rango de edad que asisten a la escuela y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 15.3,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 19.9,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 22.8,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 28.4,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 17.8,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Iztapalapa",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 27.3,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 32.4,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Milpa Alta",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 35.1,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 23.9,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 33.6,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Tlalpan",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 29.7,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Xochimilco",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 35.5,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 12.9,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 8.7,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 8.7,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "Tiempo de traslado al trabajo",
       "Valor": 12.1,
-      "Que_mide": "",
-      "Unidad": "Minutos",
-      "Fuente": ""
+      "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que tardan más de una hora en trasladarse de su vivienda al trabajo, respecto a las mujeres en ese rango de edad que trabajan y se trasladan.",
+      "Unidad": "Porcentaje",
+      "Fuente": "Encuesta Intercensal 2025, INEGI (2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 4.9,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 4.9,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 6.8,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 11.6,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 16.8,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 15.4,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 11,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 13,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 9,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 20.8,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 14.9,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 20.5,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 5.4,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 13.2,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 9.2,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "Mujeres jóvenes sin empleo por TNR",
       "Valor": 12.4,
-      "Que_mide": "",
+      "Que_mide": "Porcentaje de mujeres de 15 a 29 años que no trabajan ni buscan un empleo porque se dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Porcentaje",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Azcapotzalco",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 8.9,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 6.5,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 7,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 7.4,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 7.8,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 11.4,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 9.1,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 13.8,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 7.7,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 9.7,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 8.8,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 10,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 6.7,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 7.7,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 9.4,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
       "Variable": "TNR de mujeres jóvenes con empleo",
       "Valor": 10.1,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años con empleo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Azcapotzalco",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 16.7,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Coyoacán",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 14.9,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 24.3,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Gustavo A. Madero",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 14.8,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztacalco",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 17.8,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Iztapalapa",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 17.8,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "La Magdalena Contreras",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 12.1,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Milpa Alta",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 19.5,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Álvaro Obregón",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 16.2,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tláhuac",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 18.1,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Tlalpan",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 17.5,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Xochimilco",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 19.5,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Benito Juárez",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 17.8,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Cuauhtémoc",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 11.3,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Miguel Hidalgo",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 15.1,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     },
     {
       "Entidad": "Venustiano Carranza",
-      "Variable": "TNR de mujeres jóvenes oportunidad",
+      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
       "Valor": 13.1,
-      "Que_mide": "",
+      "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
-      "Fuente": ""
+      "Fuente": "Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (promedio de los cuatro trimestres, 2025)"
     }
   ]
 }

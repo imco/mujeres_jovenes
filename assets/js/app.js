@@ -357,7 +357,7 @@ const VARIABLE_BETTER_DIRECTION = new Map([
   ['tiempo de traslado al trabajo', false],
   ['mujeres jovenes sin empleo por tnr', false],
   ['tnr de mujeres jovenes con empleo', false],
-  ['tnr de mujeres jovenes oportunidad', false]
+  ['tnr de mujeres jovenes que no estudian ni trabajan', false]
 ]);
 const VARIABLE_DIRECTION_ALIASES = {
   'tasa de participacion economica femenina': 'tasa de participacion economica de mujeres',
@@ -367,7 +367,9 @@ const VARIABLE_DIRECTION_ALIASES = {
   'brecha de ingreso por genero': 'brecha de ingresos por genero',
   'brecha de ingreso': 'brecha de ingresos',
   'permiso de paternidad': 'permisos de paternidad',
-  'mujeres jovenes que hablan lengua indigena': 'mujeres jovenes que hablan una lengua indigena'
+  'mujeres jovenes que hablan lengua indigena': 'mujeres jovenes que hablan una lengua indigena',
+  // Nombre anterior del indicador; se conserva mientras el Sheet no se actualice.
+  'tnr de mujeres jovenes oportunidad': 'tnr de mujeres jovenes que no estudian ni trabajan'
 };
 const NO_PERCENT_SYMBOL_VARIABLES = new Set([
   'homicidios dolosos de mujeres',
@@ -414,8 +416,6 @@ const CDMX_AJUSTES = {
   'Feminicidios': { Unidad: 'Tasa por cada 100 mil mujeres' },
   'Delitos sexuales': { Unidad: 'Tasa por cada 100 mil mujeres' },
   'Duración de la jornada laboral': { Unidad: 'Horas a la semana' },
-  'Horas promedio destinadas a las tareas del hogar': { Unidad: 'Horas a la semana' },
-  'Horas promedio destinadas a los cuidados': { Unidad: 'Horas a la semana' },
   'Brecha de ingresos': {
     Que_mide: 'Diferencia de ingresos mensuales promedio de hombres y mujeres entre 15 y 29 años dividida entre los ingresos mensuales promedio de los hombres.'
   }
@@ -425,8 +425,8 @@ const CDMX_AJUSTES = {
 // Un punto por alcaldía; X y Y son dos indicadores elegidos por el lector.
 // `mas`/`menos` arman el texto de cada cuadrante («Mayor participación
 // económica y más informalidad»): describen qué significa un valor alto o bajo.
-// Quedan fuera los indicadores de la ENIGH (programas sociales, tareas del
-// hogar, cuidados y dependencia de ingresos): solo tienen dato en 5 alcaldías.
+// Quedan fuera los indicadores de la ENIGH (programas sociales y dependencia
+// de ingresos): solo tienen dato en 5 alcaldías.
 const SCATTER_INDICATORS = [
   { variable: 'Tasa de participación económica de las mujeres', label: 'Tasa de participación económica', mas: 'mayor participación económica', menos: 'menor participación económica' },
   { variable: 'Informalidad', label: 'Informalidad', mas: 'más informalidad', menos: 'menos informalidad' },
@@ -446,11 +446,13 @@ const SCATTER_INDICATORS = [
   { variable: 'Feminicidios', label: 'Feminicidios', mas: 'más feminicidios', menos: 'menos feminicidios' },
   { variable: 'Delitos sexuales', label: 'Delitos sexuales', mas: 'más delitos sexuales', menos: 'menos delitos sexuales' },
   { variable: 'Mujeres que usan transporte público', label: 'Uso de transporte público', mas: 'mayor uso de transporte público', menos: 'menor uso de transporte público' },
-  { variable: 'Tiempo de traslado a la escuela', label: 'Tiempo de traslado a la escuela', mas: 'traslados más largos a la escuela', menos: 'traslados más cortos a la escuela' },
-  { variable: 'Tiempo de traslado al trabajo', label: 'Tiempo de traslado al trabajo', mas: 'traslados más largos al trabajo', menos: 'traslados más cortos al trabajo' },
-  { variable: 'Mujeres jóvenes sin empleo por TNR', label: 'Sin empleo por trabajo no remunerado', mas: 'más mujeres sin empleo por trabajo no remunerado', menos: 'menos mujeres sin empleo por trabajo no remunerado' },
-  { variable: 'TNR de mujeres jóvenes con empleo', label: 'Trabajo no remunerado de mujeres con empleo', mas: 'más trabajo no remunerado entre mujeres con empleo', menos: 'menos trabajo no remunerado entre mujeres con empleo' },
-  { variable: 'TNR de mujeres jóvenes oportunidad', label: 'TNR de mujeres jóvenes oportunidad', mas: 'más trabajo no remunerado', menos: 'menos trabajo no remunerado' }
+  { variable: 'Tiempo de traslado a la escuela', label: 'Traslado de más de una hora a la escuela', mas: 'más traslados largos a la escuela', menos: 'menos traslados largos a la escuela' },
+  { variable: 'Tiempo de traslado al trabajo', label: 'Traslado de más de una hora al trabajo', mas: 'más traslados largos al trabajo', menos: 'menos traslados largos al trabajo' },
+  { variable: 'Mujeres jóvenes sin empleo por TNR', label: 'Sin empleo por trabajo no remunerado', mas: 'más mujeres sin empleo por TNR', menos: 'menos mujeres sin empleo por TNR' },
+  { variable: 'TNR de mujeres jóvenes con empleo', label: 'TNR, con empleo', mas: 'más TNR con empleo', menos: 'menos TNR con empleo' },
+  { variable: 'TNR de mujeres jóvenes que no estudian ni trabajan', label: 'TNR, sin estudio ni empleo', mas: 'más TNR sin estudio ni empleo', menos: 'menos TNR sin estudio ni empleo' },
+  // Nombre anterior; solo aparece si el Sheet aún no se actualiza.
+  { variable: 'TNR de mujeres jóvenes oportunidad', label: 'TNR, sin estudio ni empleo', mas: 'más TNR sin estudio ni empleo', menos: 'menos TNR sin estudio ni empleo' }
 ];
 const SCATTER_DEFAULT_X = 'Tasa de participación económica de las mujeres';
 const SCATTER_DEFAULT_Y = 'Informalidad';

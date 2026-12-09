@@ -352,7 +352,12 @@ const VARIABLE_BETTER_DIRECTION = new Map([
   ['brecha de ingresos', false],
   ['mujeres jovenes con trabajo precario', false],
   ['inclusion financiera', false],
-  ['emprendedoras', true]
+  ['emprendedoras', true],
+  ['tiempo de traslado a la escuela', false],
+  ['tiempo de traslado al trabajo', false],
+  ['mujeres jovenes sin empleo por tnr', false],
+  ['tnr de mujeres jovenes con empleo', false],
+  ['tnr de mujeres jovenes oportunidad', false]
 ]);
 const VARIABLE_DIRECTION_ALIASES = {
   'tasa de participacion economica femenina': 'tasa de participacion economica de mujeres',
@@ -381,7 +386,8 @@ const NEUTRAL_DIRECTION_VARIABLES = new Set([
   'poblacion de mujeres jovenes',
   'porcentaje de mujeres con hijos',
   'mujeres jovenes que hablan una lengua indigena',
-  'mujeres con discapacidad'
+  'mujeres con discapacidad',
+  'mujeres que usan transporte publico'
 ]);
 
 // ── Vista "Comparar" (multi-indicador) de la pestaña CDMX ────────────────────
@@ -438,7 +444,13 @@ const SCATTER_INDICATORS = [
   { variable: 'Mujeres jóvenes que hablan una lengua indígena', label: 'Mujeres que hablan una lengua indígena', mas: 'más hablantes de lengua indígena', menos: 'menos hablantes de lengua indígena' },
   { variable: 'Mujeres con discapacidad', label: 'Mujeres con discapacidad', mas: 'más mujeres con discapacidad', menos: 'menos mujeres con discapacidad' },
   { variable: 'Feminicidios', label: 'Feminicidios', mas: 'más feminicidios', menos: 'menos feminicidios' },
-  { variable: 'Delitos sexuales', label: 'Delitos sexuales', mas: 'más delitos sexuales', menos: 'menos delitos sexuales' }
+  { variable: 'Delitos sexuales', label: 'Delitos sexuales', mas: 'más delitos sexuales', menos: 'menos delitos sexuales' },
+  { variable: 'Mujeres que usan transporte público', label: 'Uso de transporte público', mas: 'mayor uso de transporte público', menos: 'menor uso de transporte público' },
+  { variable: 'Tiempo de traslado a la escuela', label: 'Tiempo de traslado a la escuela', mas: 'traslados más largos a la escuela', menos: 'traslados más cortos a la escuela' },
+  { variable: 'Tiempo de traslado al trabajo', label: 'Tiempo de traslado al trabajo', mas: 'traslados más largos al trabajo', menos: 'traslados más cortos al trabajo' },
+  { variable: 'Mujeres jóvenes sin empleo por TNR', label: 'Sin empleo por trabajo no remunerado', mas: 'más mujeres sin empleo por trabajo no remunerado', menos: 'menos mujeres sin empleo por trabajo no remunerado' },
+  { variable: 'TNR de mujeres jóvenes con empleo', label: 'Trabajo no remunerado de mujeres con empleo', mas: 'más trabajo no remunerado entre mujeres con empleo', menos: 'menos trabajo no remunerado entre mujeres con empleo' },
+  { variable: 'TNR de mujeres jóvenes oportunidad', label: 'TNR de mujeres jóvenes oportunidad', mas: 'más trabajo no remunerado', menos: 'menos trabajo no remunerado' }
 ];
 const SCATTER_DEFAULT_X = 'Tasa de participación económica de las mujeres';
 const SCATTER_DEFAULT_Y = 'Informalidad';
@@ -2604,6 +2616,7 @@ function getVariableDirection(variableName) {
 function resolveUnitSymbol(variableName, unidad) {
   const u = String(unidad || '').toLowerCase();
   if (u.includes('hora')) return ' h';
+  if (u.includes('minuto')) return ' min';
   if (u.includes('100 mil') || u.includes('100mil') || u.includes('cada 100')) return '';
   if (shouldHidePercentSymbol(variableName)) return '';
   if (normalizeCountry(variableName).includes('delitos sexuales')) return '';

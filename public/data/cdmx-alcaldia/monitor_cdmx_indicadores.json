@@ -20,7 +20,7 @@
     },
     {
       "Entidad": "Azcapotzalco",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 4,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -60,7 +60,7 @@
     },
     {
       "Entidad": "Azcapotzalco",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 0.9,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -116,14 +116,6 @@
     },
     {
       "Entidad": "Azcapotzalco",
-      "Variable": "Inclusión financiera",
-      "Valor": 6.7,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Azcapotzalco",
       "Variable": "Emprendedoras",
       "Valor": 6.2,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -148,7 +140,7 @@
     },
     {
       "Entidad": "Coyoacán",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 6.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -188,7 +180,7 @@
     },
     {
       "Entidad": "Coyoacán",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 0.9,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -244,14 +236,6 @@
     },
     {
       "Entidad": "Coyoacán",
-      "Variable": "Inclusión financiera",
-      "Valor": 17.2,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Coyoacán",
       "Variable": "Emprendedoras",
       "Valor": 2.9,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -276,7 +260,7 @@
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 3.3,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -364,14 +348,6 @@
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
-      "Variable": "Inclusión financiera",
-      "Valor": 27.9,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Cuajimalpa de Morelos",
       "Variable": "Emprendedoras",
       "Valor": 6.2,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -396,7 +372,7 @@
     },
     {
       "Entidad": "Gustavo A. Madero",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 4.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -444,7 +420,7 @@
     },
     {
       "Entidad": "Gustavo A. Madero",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 0.7,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -500,14 +476,6 @@
     },
     {
       "Entidad": "Gustavo A. Madero",
-      "Variable": "Inclusión financiera",
-      "Valor": 2.5,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Gustavo A. Madero",
       "Variable": "Dependencia de ingresos",
       "Valor": 34.97,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no percibe ingresos monetarios directos respecto a la población total en ese rango de edad.",
@@ -540,7 +508,7 @@
     },
     {
       "Entidad": "Iztacalco",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 3.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -580,7 +548,7 @@
     },
     {
       "Entidad": "Iztacalco",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 1.4,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -636,14 +604,6 @@
     },
     {
       "Entidad": "Iztacalco",
-      "Variable": "Inclusión financiera",
-      "Valor": 19.6,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Iztacalco",
       "Variable": "Emprendedoras",
       "Valor": 16.8,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -668,7 +628,7 @@
     },
     {
       "Entidad": "Iztapalapa",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 5.6,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -716,7 +676,7 @@
     },
     {
       "Entidad": "Iztapalapa",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 1.6,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -772,14 +732,6 @@
     },
     {
       "Entidad": "Iztapalapa",
-      "Variable": "Inclusión financiera",
-      "Valor": 2.2,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Iztapalapa",
       "Variable": "Dependencia de ingresos",
       "Valor": 21.33,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no percibe ingresos monetarios directos respecto a la población total en ese rango de edad.",
@@ -812,7 +764,7 @@
     },
     {
       "Entidad": "La Magdalena Contreras",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 4.5,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -900,14 +852,6 @@
     },
     {
       "Entidad": "La Magdalena Contreras",
-      "Variable": "Inclusión financiera",
-      "Valor": 45.3,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "La Magdalena Contreras",
       "Variable": "Emprendedoras",
       "Valor": 14.5,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -932,7 +876,7 @@
     },
     {
       "Entidad": "Milpa Alta",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 15.2,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -980,7 +924,7 @@
     },
     {
       "Entidad": "Milpa Alta",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 5,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1068,7 +1012,7 @@
     },
     {
       "Entidad": "Álvaro Obregón",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 4.1,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -1108,7 +1052,7 @@
     },
     {
       "Entidad": "Álvaro Obregón",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 1.2,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1164,14 +1108,6 @@
     },
     {
       "Entidad": "Álvaro Obregón",
-      "Variable": "Inclusión financiera",
-      "Valor": 2.6,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Álvaro Obregón",
       "Variable": "Emprendedoras",
       "Valor": 4.6,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -1196,7 +1132,7 @@
     },
     {
       "Entidad": "Tláhuac",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 7.6,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -1236,7 +1172,7 @@
     },
     {
       "Entidad": "Tláhuac",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 2,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1292,14 +1228,6 @@
     },
     {
       "Entidad": "Tláhuac",
-      "Variable": "Inclusión financiera",
-      "Valor": 42.6,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Tláhuac",
       "Variable": "Emprendedoras",
       "Valor": 10.1,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -1324,7 +1252,7 @@
     },
     {
       "Entidad": "Tlalpan",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 5.3,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -1372,7 +1300,7 @@
     },
     {
       "Entidad": "Tlalpan",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 1.1,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1428,14 +1356,6 @@
     },
     {
       "Entidad": "Tlalpan",
-      "Variable": "Inclusión financiera",
-      "Valor": 33.4,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Tlalpan",
       "Variable": "Dependencia de ingresos",
       "Valor": 40.31,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no percibe ingresos monetarios directos respecto a la población total en ese rango de edad.",
@@ -1468,7 +1388,7 @@
     },
     {
       "Entidad": "Xochimilco",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 9.1,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -1516,7 +1436,7 @@
     },
     {
       "Entidad": "Xochimilco",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 1.8,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1572,14 +1492,6 @@
     },
     {
       "Entidad": "Xochimilco",
-      "Variable": "Inclusión financiera",
-      "Valor": 58.1,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Xochimilco",
       "Variable": "Dependencia de ingresos",
       "Valor": 27.16,
       "Que_mide": "Porcentaje de mujeres entre 15 y 29 años que no percibe ingresos monetarios directos respecto a la población total en ese rango de edad.",
@@ -1612,7 +1524,7 @@
     },
     {
       "Entidad": "Benito Juárez",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 4.5,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -1652,7 +1564,7 @@
     },
     {
       "Entidad": "Benito Juárez",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 2.1,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1708,14 +1620,6 @@
     },
     {
       "Entidad": "Benito Juárez",
-      "Variable": "Inclusión financiera",
-      "Valor": 6.3,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Benito Juárez",
       "Variable": "Emprendedoras",
       "Valor": 4.1,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -1740,7 +1644,7 @@
     },
     {
       "Entidad": "Cuauhtémoc",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 6.9,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -1780,7 +1684,7 @@
     },
     {
       "Entidad": "Cuauhtémoc",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 3.6,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1836,14 +1740,6 @@
     },
     {
       "Entidad": "Cuauhtémoc",
-      "Variable": "Inclusión financiera",
-      "Valor": 2.1,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Cuauhtémoc",
       "Variable": "Emprendedoras",
       "Valor": 18.7,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -1868,7 +1764,7 @@
     },
     {
       "Entidad": "Miguel Hidalgo",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 5.5,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -1908,7 +1804,7 @@
     },
     {
       "Entidad": "Miguel Hidalgo",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 0.9,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -1964,14 +1860,6 @@
     },
     {
       "Entidad": "Miguel Hidalgo",
-      "Variable": "Inclusión financiera",
-      "Valor": 55.9,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
-    },
-    {
-      "Entidad": "Miguel Hidalgo",
       "Variable": "Emprendedoras",
       "Valor": 5.3,
       "Que_mide": "Porcentaje de emprendedoras entre 15 años y 29 años respecto a la PEA en ese rango de edad.",
@@ -1996,7 +1884,7 @@
     },
     {
       "Entidad": "Venustiano Carranza",
-      "Variable": "Mujeres jóvenes que hablan una lengua indígena",
+      "Variable": "Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes",
       "Valor": 4.7,
       "Que_mide": "Porcentaje de mujeres entre 15 a 29 años que hablan lengua indígena y/o se autoadscriben como afrodescendientes, respecto al total de mujeres en ese grupo de edad.",
       "Unidad": "Porcentaje",
@@ -2036,7 +1924,7 @@
     },
     {
       "Entidad": "Venustiano Carranza",
-      "Variable": "Feminicidios",
+      "Variable": "Homicidios dolosos de mujeres",
       "Valor": 1.3,
       "Que_mide": "Mujeres víctimas de feminicidios por cada 100 mil mujeres.",
       "Unidad": "Tasa por cada 100 mil mujeres",
@@ -2089,14 +1977,6 @@
       "Que_mide": "Porcentaje de mujeres ocupadas entre 15 y 29 años sin seguridad social y con ingresos por debajo de la linea de bienestar respecto a la población ocupada en ese rango de edad.",
       "Unidad": "Porcentaje",
       "Fuente": "Global Opportunity Youth (GOYN) CDMX con datos de la Encuesta Nacional de Ocupación y Empleo (ENOE), INEGI (3T 2024)"
-    },
-    {
-      "Entidad": "Venustiano Carranza",
-      "Variable": "Inclusión financiera",
-      "Valor": 8.7,
-      "Que_mide": "Valor absoluto de la diferencia entre la media ponderada de los montos otorgados a hombres y mujeres entre 18 y 29 años para créditos de vivienda dividida entre el promedio de los montos otorgados a hombres",
-      "Unidad": "Porcentaje",
-      "Fuente": "Tukan con datos de la Comisión Nacional Bancaria y de Valores (2024)"
     },
     {
       "Entidad": "Venustiano Carranza",
@@ -2748,7 +2628,7 @@
     },
     {
       "Entidad": "Azcapotzalco",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 16.7,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2756,7 +2636,7 @@
     },
     {
       "Entidad": "Coyoacán",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 14.9,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2764,7 +2644,7 @@
     },
     {
       "Entidad": "Cuajimalpa de Morelos",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 24.3,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2772,7 +2652,7 @@
     },
     {
       "Entidad": "Gustavo A. Madero",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 14.8,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2780,7 +2660,7 @@
     },
     {
       "Entidad": "Iztacalco",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 17.8,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2788,7 +2668,7 @@
     },
     {
       "Entidad": "Iztapalapa",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 17.8,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2796,7 +2676,7 @@
     },
     {
       "Entidad": "La Magdalena Contreras",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 12.1,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2804,7 +2684,7 @@
     },
     {
       "Entidad": "Milpa Alta",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 19.5,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2812,7 +2692,7 @@
     },
     {
       "Entidad": "Álvaro Obregón",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 16.2,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2820,7 +2700,7 @@
     },
     {
       "Entidad": "Tláhuac",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 18.1,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2828,7 +2708,7 @@
     },
     {
       "Entidad": "Tlalpan",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 17.5,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2836,7 +2716,7 @@
     },
     {
       "Entidad": "Xochimilco",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 19.5,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2844,7 +2724,7 @@
     },
     {
       "Entidad": "Benito Juárez",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 17.8,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2852,7 +2732,7 @@
     },
     {
       "Entidad": "Cuauhtémoc",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 11.3,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2860,7 +2740,7 @@
     },
     {
       "Entidad": "Miguel Hidalgo",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 15.1,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",
@@ -2868,7 +2748,7 @@
     },
     {
       "Entidad": "Venustiano Carranza",
-      "Variable": "TNR de mujeres jóvenes que no estudian ni trabajan",
+      "Variable": "TNR de mujeres jóvenes oportunidad",
       "Valor": 13.1,
       "Que_mide": "Horas promedio a la semana que las mujeres de 15 a 29 años fuera del mercado laboral y del sistema educativo dedican a tareas del hogar y de cuidados no remuneradas.",
       "Unidad": "Horas a la semana",

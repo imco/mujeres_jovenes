@@ -339,6 +339,7 @@ const VARIABLE_BETTER_DIRECTION = new Map([
   ['poblacion de mujeres jovenes', true],
   ['porcentaje de mujeres con hijos', true],
   ['mujeres jovenes que hablan una lengua indigena', true],
+  ['mujeres jovenes hablantes de lengua indigena yo afrodescendientes', true],
   ['mujeres con discapacidad', true],
   ['rezago educativo', false],
   ['mujeres fuera del sistema educativo y del mercado de trabajo', false],
@@ -357,7 +358,7 @@ const VARIABLE_BETTER_DIRECTION = new Map([
   ['tiempo de traslado al trabajo', false],
   ['mujeres jovenes sin empleo por tnr', false],
   ['tnr de mujeres jovenes con empleo', false],
-  ['tnr de mujeres jovenes que no estudian ni trabajan', false]
+  ['tnr de mujeres jovenes oportunidad', false]
 ]);
 const VARIABLE_DIRECTION_ALIASES = {
   'tasa de participacion economica femenina': 'tasa de participacion economica de mujeres',
@@ -368,8 +369,8 @@ const VARIABLE_DIRECTION_ALIASES = {
   'brecha de ingreso': 'brecha de ingresos',
   'permiso de paternidad': 'permisos de paternidad',
   'mujeres jovenes que hablan lengua indigena': 'mujeres jovenes que hablan una lengua indigena',
-  // Nombre anterior del indicador; se conserva mientras el Sheet no se actualice.
-  'tnr de mujeres jovenes oportunidad': 'tnr de mujeres jovenes que no estudian ni trabajan'
+  // Nombre que tuvo el indicador; se conserva mientras el Sheet no se actualice.
+  'tnr de mujeres jovenes que no estudian ni trabajan': 'tnr de mujeres jovenes oportunidad'
 };
 const NO_PERCENT_SYMBOL_VARIABLES = new Set([
   'homicidios dolosos de mujeres',
@@ -388,6 +389,7 @@ const NEUTRAL_DIRECTION_VARIABLES = new Set([
   'poblacion de mujeres jovenes',
   'porcentaje de mujeres con hijos',
   'mujeres jovenes que hablan una lengua indigena',
+  'mujeres jovenes hablantes de lengua indigena yo afrodescendientes',
   'mujeres con discapacidad',
   'mujeres que usan transporte publico'
 ]);
@@ -414,6 +416,7 @@ const COMPARE_COLOR_NEUTRAL_HIGH = '#cfcbe8';
 // origen, aquí se fijan la unidad real y la definición revisada de la brecha.
 const CDMX_AJUSTES = {
   'Feminicidios': { Unidad: 'Tasa por cada 100 mil mujeres' },
+  'Homicidios dolosos de mujeres': { Unidad: 'Tasa por cada 100 mil mujeres' },
   'Delitos sexuales': { Unidad: 'Tasa por cada 100 mil mujeres' },
   'Duración de la jornada laboral': { Unidad: 'Horas a la semana' },
   'Brecha de ingresos': {
@@ -437,12 +440,12 @@ const SCATTER_INDICATORS = [
   { variable: 'Duración de la jornada laboral', label: 'Duración de la jornada laboral', mas: 'jornadas laborales más largas', menos: 'jornadas laborales más cortas' },
   { variable: 'Brecha de ingresos', label: 'Brecha de ingresos', mas: 'mayor brecha de ingresos', menos: 'menor brecha de ingresos' },
   { variable: 'Emprendedoras', label: 'Emprendedoras', mas: 'más emprendedoras', menos: 'menos emprendedoras' },
-  // El indicador mide la brecha en montos de crédito: un valor alto es menos inclusión.
-  { variable: 'Inclusión financiera', label: 'Inclusión financiera', mas: 'menor inclusión financiera', menos: 'mayor inclusión financiera' },
   { variable: 'Acceso a servicios de salud', label: 'Sin acceso a servicios de salud', mas: 'más mujeres sin acceso a salud', menos: 'menos mujeres sin acceso a salud' },
   { variable: 'Población de mujeres jóvenes', label: 'Población de mujeres jóvenes', mas: 'más mujeres jóvenes', menos: 'menos mujeres jóvenes' },
+  { variable: 'Mujeres jóvenes hablantes de lengua indígena y/o afrodescendientes', label: 'Hablantes de lengua indígena y/o afrodescendientes', mas: 'más indígenas o afrodescendientes', menos: 'menos indígenas o afrodescendientes' },
   { variable: 'Mujeres jóvenes que hablan una lengua indígena', label: 'Mujeres que hablan una lengua indígena', mas: 'más hablantes de lengua indígena', menos: 'menos hablantes de lengua indígena' },
   { variable: 'Mujeres con discapacidad', label: 'Mujeres con discapacidad', mas: 'más mujeres con discapacidad', menos: 'menos mujeres con discapacidad' },
+  { variable: 'Homicidios dolosos de mujeres', label: 'Homicidios dolosos de mujeres', mas: 'más homicidios dolosos', menos: 'menos homicidios dolosos' },
   { variable: 'Feminicidios', label: 'Feminicidios', mas: 'más feminicidios', menos: 'menos feminicidios' },
   { variable: 'Delitos sexuales', label: 'Delitos sexuales', mas: 'más delitos sexuales', menos: 'menos delitos sexuales' },
   { variable: 'Mujeres que usan transporte público', label: 'Uso de transporte público', mas: 'mayor uso de transporte público', menos: 'menor uso de transporte público' },
@@ -450,9 +453,9 @@ const SCATTER_INDICATORS = [
   { variable: 'Tiempo de traslado al trabajo', label: 'Traslado de más de una hora al trabajo', mas: 'más traslados largos al trabajo', menos: 'menos traslados largos al trabajo' },
   { variable: 'Mujeres jóvenes sin empleo por TNR', label: 'Sin empleo por trabajo no remunerado', mas: 'más mujeres sin empleo por TNR', menos: 'menos mujeres sin empleo por TNR' },
   { variable: 'TNR de mujeres jóvenes con empleo', label: 'TNR, con empleo', mas: 'más TNR con empleo', menos: 'menos TNR con empleo' },
-  { variable: 'TNR de mujeres jóvenes que no estudian ni trabajan', label: 'TNR, sin estudio ni empleo', mas: 'más TNR sin estudio ni empleo', menos: 'menos TNR sin estudio ni empleo' },
-  // Nombre anterior; solo aparece si el Sheet aún no se actualiza.
-  { variable: 'TNR de mujeres jóvenes oportunidad', label: 'TNR, sin estudio ni empleo', mas: 'más TNR sin estudio ni empleo', menos: 'menos TNR sin estudio ni empleo' }
+  { variable: 'TNR de mujeres jóvenes oportunidad', label: 'TNR, sin estudio ni empleo', mas: 'más TNR sin estudio ni empleo', menos: 'menos TNR sin estudio ni empleo' },
+  // Nombres anteriores de los indicadores: solo aparecen si el Sheet aún no se actualiza.
+  { variable: 'TNR de mujeres jóvenes que no estudian ni trabajan', label: 'TNR, sin estudio ni empleo', mas: 'más TNR sin estudio ni empleo', menos: 'menos TNR sin estudio ni empleo' }
 ];
 const SCATTER_DEFAULT_X = 'Tasa de participación económica de las mujeres';
 const SCATTER_DEFAULT_Y = 'Informalidad';

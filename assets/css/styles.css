@@ -1487,9 +1487,9 @@ h2 {
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   }
   .scatter-controls .scatter-field:last-child { grid-column: 1 / -1; }
-  .scatter-band { height: 3.6rem; }
-  .scatter-quad { font-size: .66rem; padding: .2rem .45rem; -webkit-line-clamp: 3; }
-  .mexico-map-wrap.scatter-view .mexico-map-stage { height: clamp(460px, 66vh, 560px); }
+  .scatter-band { height: 4.5rem; }
+  .scatter-quad { font-size: .66rem; padding: .2rem .45rem; -webkit-line-clamp: 4; }
+  .mexico-map-wrap.scatter-view .mexico-map-stage { height: clamp(500px, 72vh, 600px); }
 }
 
 .map-source,
